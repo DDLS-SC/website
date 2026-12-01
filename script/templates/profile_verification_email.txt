@@ -1,0 +1,44 @@
+Subject: Please verify your DDLS Research School profile
+
+Hi {name},
+
+The DDLS Student Council is updating public student profiles for the website.
+Below is the information we currently have for you (cohort {cohort}).
+
+Please reply to this email and list only the fields that need changing,
+using the format below. If everything looks correct, a short "Looks good"
+reply is enough.
+
+  Field: corrected value
+
+Example:
+  orcid: https://orcid.org/0000-0002-1825-0097
+  linkedin: https://www.linkedin.com/in/your-profile
+  github: https://github.com/your-username
+
+Notes:
+- "not available" means we do not have that link or value yet — please send it if you have one.
+- university must be your host university (industrial partners go in affiliation_note).
+- ra is one of: PMD, CMB, EBI, EB.
+- status is Student or Alumnus.
+- orcid should be a full URL: https://orcid.org/XXXX-XXXX-XXXX-XXXX
+- publications are bare DOIs (e.g. 10.1234/example), one per line if you correct them.
+
+----- Current profile -----
+name: {name}
+cohort: {cohort}
+university: {university}
+affiliation_note: {affiliation_note}
+ra: {ra}
+status: {status}
+email: {email}
+linkedin: {linkedin}
+github: {github}
+ggscholar: {ggscholar}
+orcid: {orcid}
+publications:
+{publications_block}
+----- End profile -----
+
+Thank you,
+DDLS Student Council
