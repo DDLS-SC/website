@@ -1,212 +1,214 @@
 {
   "students_total": 134,
-  "students_with_publications": 41,
-  "unique_dois": 143,
-  "works_resolved": 143,
+  "students_with_publications": 42,
+  "unique_dois": 145,
+  "works_resolved": 145,
   "publications_by_ra": {
     "CMB": 44,
     "PMD": 62,
-    "EBI": 28,
+    "EBI": 30,
     "EB": 16
   },
   "publications_by_cohort": {
-    "2024": 113,
-    "2025": 36,
+    "2024": 114,
+    "2025": 37,
     "2026": 1
   },
   "citations_by_ra": {
-    "CMB": 528,
-    "PMD": 1352,
-    "EBI": 442,
-    "EB": 267
+    "CMB": 530,
+    "PMD": 1395,
+    "EBI": 440,
+    "EB": 275
   },
   "mean_fwci_by_ra": {
-    "CMB": 2.0527088235294118,
-    "PMD": 5.888313461538461,
-    "EBI": 3.2125291666666667,
-    "EB": 3.4371461538461534
+    "CMB": 2.040885294117647,
+    "PMD": 5.807501886792453,
+    "EBI": 2.9228296296296294,
+    "EB": 3.4431076923076924
   },
   "mean_journal_impact_by_ra": {
-    "CMB": 6.747272727272727,
-    "PMD": 10.51758064516129,
-    "EBI": 6.207857142857143,
-    "EB": 5.99375
+    "CMB": 6.8109090909090915,
+    "PMD": 10.633870967741935,
+    "EBI": 6.798,
+    "EB": 6.12875
   },
   "journal_impacts": [
-    6.65,
-    17.73,
-    9.59,
-    9.59,
-    4.06,
-    17.73,
-    16.57,
-    3.94,
-    7.9,
-    4.63,
-    14.74,
-    14.74,
-    18.54,
-    18.54,
-    3.11,
-    3.33,
-    9.97,
-    6.63,
+    6.71,
+    17.85,
+    9.63,
+    9.63,
+    4.15,
+    17.85,
+    16.67,
+    3.98,
+    7.95,
+    4.65,
+    14.82,
+    14.82,
+    18.63,
+    18.63,
+    3.12,
+    3.37,
+    10.03,
+    6.67,
     2.43,
-    3.67,
-    4.58,
-    4.8,
-    4.58,
-    6.77,
-    6.34,
-    3.06,
-    22.2,
-    0.09,
-    18.43,
-    18.12,
-    1.2,
-    14.74,
-    31.79,
-    3.52,
-    31.79,
-    1.2,
-    12.08,
-    12.47,
-    0.99,
-    5.2,
     3.72,
-    7.27,
-    11.76,
-    20.7,
-    1.87,
-    4.8,
-    31.86,
-    25.92,
-    0.34,
-    19.75,
-    19.75,
-    1.2,
-    3.23,
-    0.72,
-    1.2,
-    1.2,
-    12.78,
-    0.74,
-    9.01,
-    9.01,
-    8.58,
-    1.2,
-    1.45,
-    10.59,
-    8.09,
-    3.45,
-    20.7,
-    18.12,
-    11.07,
-    20.7,
-    18.12,
-    1.2,
-    4.44,
-    0.74,
-    5.88,
-    10.01,
-    10.63,
-    2.56,
-    17.96,
-    17.02,
-    3.17,
-    6.44,
-    6.44,
-    7.02,
-    3.17,
-    0.34,
-    1.66,
-    1.66,
-    4.76,
-    5.91,
-    7.56,
-    7.08,
-    1.2,
-    1.2,
-    7.58,
-    5.42,
-    1.2,
-    9.39,
-    12.18,
-    0.99,
-    5.81,
-    5.33,
-    0.34,
-    2.89,
-    1.2,
-    0.69,
-    1.08,
-    3.75,
-    7.08,
-    1.38,
-    1.31,
-    6.44,
-    2.23,
-    2.23,
-    2.23,
-    9.09,
-    20.7,
-    1.09,
-    5.65,
-    6.63,
-    31.79,
+    4.61,
+    4.83,
+    4.61,
+    6.82,
+    6.38,
+    3.06,
+    22.34,
+    0.11,
+    18.57,
+    18.27,
+    1.21,
+    14.82,
+    31.99,
+    3.54,
+    31.99,
+    1.21,
+    12.15,
+    12.55,
     0.42,
-    1.2,
-    4.81,
-    4.81,
-    8.52,
-    3.41,
-    3.4,
-    6.08,
-    3.41,
-    3.41,
-    5.87,
-    6.87,
-    5.27,
-    6.87,
-    5.27,
-    16.57,
-    16.57,
-    1.2,
-    10.63,
-    17.17,
+    5.23,
+    3.74,
+    7.31,
+    11.83,
+    20.83,
+    1.88,
+    4.84,
+    32.04,
+    26.04,
+    0.34,
+    19.95,
+    19.95,
+    1.21,
+    3.31,
+    0.73,
+    1.21,
+    1.21,
+    12.84,
+    0.75,
+    9.1,
+    9.1,
+    8.62,
+    1.21,
+    1.46,
+    10.66,
+    8.17,
+    3.57,
+    20.83,
+    18.27,
+    11.18,
+    20.83,
+    18.27,
+    1.21,
+    4.5,
+    3.57,
+    6.13,
+    10.07,
+    10.7,
+    2.59,
+    18.13,
+    17.09,
+    3.2,
+    6.86,
+    6.86,
+    7.6,
+    3.2,
+    0.34,
+    1.66,
+    1.66,
     4.8,
-    10.63
+    5.95,
+    7.63,
+    7.13,
+    1.21,
+    1.21,
+    7.65,
+    5.49,
+    1.21,
+    9.43,
+    12.27,
+    1.0,
+    5.86,
+    5.34,
+    0.34,
+    2.91,
+    12.15,
+    12.15,
+    0.74,
+    1.09,
+    3.78,
+    7.13,
+    1.38,
+    1.32,
+    6.86,
+    2.25,
+    2.25,
+    2.25,
+    9.12,
+    20.83,
+    1.1,
+    6.44,
+    5.67,
+    6.67,
+    31.99,
+    0.42,
+    1.21,
+    4.87,
+    4.87,
+    8.8,
+    3.44,
+    3.41,
+    6.11,
+    3.44,
+    3.44,
+    5.79,
+    6.95,
+    5.3,
+    6.95,
+    5.3,
+    16.67,
+    16.67,
+    1.21,
+    10.7,
+    17.26,
+    4.83,
+    10.7
   ],
   "journals": [
     {
       "name": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "count": 13,
-      "impact": 1.2
+      "count": 12,
+      "impact": 1.21
     },
     {
       "name": "Nature Communications",
       "count": 4,
-      "impact": 20.7
+      "impact": 20.83
     },
     {
       "name": "Science Advances",
       "count": 3,
-      "impact": 16.57
+      "impact": 16.67
     },
     {
       "name": "Cell Reports Medicine",
       "count": 3,
-      "impact": 14.74
+      "impact": 14.82
     },
     {
       "name": "Nature Neuroscience",
       "count": 3,
-      "impact": 18.12
+      "impact": 18.27
     },
     {
       "name": "Nature Medicine",
       "count": 3,
-      "impact": 31.79
+      "impact": 31.99
     },
     {
       "name": "Research Square",
@@ -216,72 +218,77 @@
     {
       "name": "Proceedings of the National Academy of Sciences",
       "count": 3,
-      "impact": 10.63
+      "impact": 10.7
     },
     {
       "name": "Molecular Ecology Resources",
       "count": 3,
-      "impact": 6.44
+      "impact": 6.86
     },
     {
       "name": "Open Research Europe",
       "count": 3,
-      "impact": 2.23
+      "impact": 2.25
     },
     {
       "name": "Lecture notes in computer science",
       "count": 3,
-      "impact": 3.41
+      "impact": 3.44
     },
     {
       "name": "Journal of the American Chemical Society",
       "count": 2,
-      "impact": 17.73
+      "impact": 17.85
     },
     {
       "name": "mAbs",
       "count": 2,
-      "impact": 9.59
+      "impact": 9.63
     },
     {
       "name": "Nature Metabolism",
       "count": 2,
-      "impact": 18.54
+      "impact": 18.63
     },
     {
       "name": "Scientific Reports",
       "count": 2,
-      "impact": 6.63
+      "impact": 6.67
     },
     {
       "name": "BMC Genomics",
       "count": 2,
-      "impact": 4.58
+      "impact": 4.61
     },
     {
       "name": "Microbiology Spectrum",
       "count": 2,
-      "impact": 4.8
+      "impact": 4.83
     },
     {
-      "name": "medRxiv",
+      "name": "SSRN Electronic Journal",
       "count": 2,
-      "impact": 0.99
+      "impact": 0.42
     },
     {
       "name": "Nature Methods",
       "count": 2,
-      "impact": 19.75
+      "impact": 19.95
     },
     {
       "name": "Cell Reports",
       "count": 2,
-      "impact": 9.01
+      "impact": 9.1
+    },
+    {
+      "name": "Cortex",
+      "count": 2,
+      "impact": 3.57
     },
     {
       "name": "Biological Invasions",
       "count": 2,
-      "impact": 3.17
+      "impact": 3.2
     },
     {
       "name": "Biodiversity Data Journal",
@@ -291,62 +298,67 @@
     {
       "name": "International Journal of Molecular Sciences",
       "count": 2,
-      "impact": 7.08
+      "impact": 7.13
+    },
+    {
+      "name": "Genome biology",
+      "count": 2,
+      "impact": 12.15
     },
     {
       "name": "Proceedings of the Royal Society B Biological Sciences",
       "count": 2,
-      "impact": 4.81
+      "impact": 4.87
     },
     {
       "name": "Artificial Intelligence in the Life Sciences",
       "count": 2,
-      "impact": 6.87
+      "impact": 6.95
     },
     {
       "name": "Molecular Pharmaceutics",
       "count": 2,
-      "impact": 5.27
+      "impact": 5.3
     },
     {
       "name": "Journal of Chemical Theory and Computation",
       "count": 1,
-      "impact": 6.65
+      "impact": 6.71
     },
     {
       "name": "Structure",
       "count": 1,
-      "impact": 4.06
+      "impact": 4.15
     },
     {
       "name": "Frontiers in Allergy",
       "count": 1,
-      "impact": 3.94
+      "impact": 3.98
     },
     {
       "name": "Frontiers in Immunology",
       "count": 1,
-      "impact": 7.9
+      "impact": 7.95
     },
     {
       "name": "Antibodies",
       "count": 1,
-      "impact": 4.63
+      "impact": 4.65
     },
     {
       "name": "Epigenomics",
       "count": 1,
-      "impact": 3.11
+      "impact": 3.12
     },
     {
       "name": "Biological Psychiatry Global Open Science",
       "count": 1,
-      "impact": 3.33
+      "impact": 3.37
     },
     {
       "name": "Nature Chemical Biology",
       "count": 1,
-      "impact": 9.97
+      "impact": 10.03
     },
     {
       "name": "Gut Microbes Reports",
@@ -356,17 +368,17 @@
     {
       "name": "Molecular Plant-Microbe Interactions",
       "count": 1,
-      "impact": 3.67
+      "impact": 3.72
     },
     {
       "name": "BMC Microbiology",
       "count": 1,
-      "impact": 6.77
+      "impact": 6.82
     },
     {
       "name": "BMC Biology",
       "count": 1,
-      "impact": 6.34
+      "impact": 6.38
     },
     {
       "name": "Expert Review of Proteomics",
@@ -376,227 +388,222 @@
     {
       "name": "Science",
       "count": 1,
-      "impact": 22.2
+      "impact": 22.34
     },
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
       "count": 1,
-      "impact": 0.09
+      "impact": 0.11
     },
     {
       "name": "Nature Genetics",
       "count": 1,
-      "impact": 18.43
+      "impact": 18.57
     },
     {
       "name": "Human Molecular Genetics",
       "count": 1,
-      "impact": 3.52
+      "impact": 3.54
     },
     {
       "name": "Environment International",
       "count": 1,
-      "impact": 12.08
+      "impact": 12.15
     },
     {
       "name": "The Lancet Microbe",
       "count": 1,
-      "impact": 12.47
+      "impact": 12.55
     },
     {
       "name": "BMJ Global Health",
       "count": 1,
-      "impact": 5.2
+      "impact": 5.23
     },
     {
       "name": "BMJ Open",
       "count": 1,
-      "impact": 3.72
+      "impact": 3.74
     },
     {
       "name": "Antimicrobial Resistance and Infection Control",
       "count": 1,
-      "impact": 7.27
+      "impact": 7.31
     },
     {
       "name": "PLoS Medicine",
       "count": 1,
-      "impact": 11.76
+      "impact": 11.83
     },
     {
       "name": "Molecular Omics",
       "count": 1,
-      "impact": 1.87
+      "impact": 1.88
     },
     {
       "name": "Viruses",
       "count": 1,
-      "impact": 4.8
+      "impact": 4.84
     },
     {
       "name": "Cell Metabolism",
       "count": 1,
-      "impact": 31.86
+      "impact": 32.04
     },
     {
       "name": "Nature Sustainability",
       "count": 1,
-      "impact": 25.92
+      "impact": 26.04
     },
     {
       "name": "Journal of Cell Science",
       "count": 1,
-      "impact": 3.23
+      "impact": 3.31
     },
     {
       "name": "Preprints.org",
       "count": 1,
-      "impact": 0.72
+      "impact": 0.73
     },
     {
       "name": "Nature Ecology & Evolution",
       "count": 1,
-      "impact": 12.78
+      "impact": 12.84
     },
     {
       "name": "EcoEvoRxiv",
       "count": 1,
-      "impact": 0.74
+      "impact": 0.75
     },
     {
       "name": "Oxford Open Immunology",
       "count": 1,
-      "impact": 8.58
+      "impact": 8.62
     },
     {
       "name": "Alzheimer s & Dementia",
       "count": 1,
-      "impact": 1.45
+      "impact": 1.46
     },
     {
       "name": "Acta Neuropathologica",
       "count": 1,
-      "impact": 10.59
+      "impact": 10.66
     },
     {
       "name": "Acta Psychologica",
       "count": 1,
-      "impact": 8.09
-    },
-    {
-      "name": "Cortex",
-      "count": 1,
-      "impact": 3.45
+      "impact": 8.17
     },
     {
       "name": "Brain",
       "count": 1,
-      "impact": 11.07
+      "impact": 11.18
     },
     {
       "name": "The Journal of Open Source Software",
       "count": 1,
-      "impact": 4.44
-    },
-    {
-      "name": "PsyArXiv (OSF Preprints)",
-      "count": 1,
-      "impact": 0.74
+      "impact": 4.5
     },
     {
       "name": "Arthritis & Rheumatology",
       "count": 1,
-      "impact": 5.88
+      "impact": 6.13
     },
     {
       "name": "Communications Medicine",
       "count": 1,
-      "impact": 10.01
+      "impact": 10.07
     },
     {
       "name": "Bioinformatics Advances",
       "count": 1,
-      "impact": 2.56
+      "impact": 2.59
     },
     {
       "name": "Nucleic Acids Research",
       "count": 1,
-      "impact": 17.96
+      "impact": 18.13
     },
     {
       "name": "Science Translational Medicine",
       "count": 1,
-      "impact": 17.02
+      "impact": 17.09
     },
     {
       "name": "Methods in Ecology and Evolution",
       "count": 1,
-      "impact": 7.02
+      "impact": 7.6
     },
     {
       "name": "Frontiers in Molecular Biosciences",
       "count": 1,
-      "impact": 4.76
+      "impact": 4.8
     },
     {
       "name": "Frontiers in Chemistry",
       "count": 1,
-      "impact": 5.91
+      "impact": 5.95
     },
     {
       "name": "Cells",
       "count": 1,
-      "impact": 7.56
+      "impact": 7.63
     },
     {
       "name": "Bioinformatics",
       "count": 1,
-      "impact": 7.58
+      "impact": 7.65
     },
     {
       "name": "PLoS Computational Biology",
       "count": 1,
-      "impact": 5.42
+      "impact": 5.49
     },
     {
       "name": "Nano Letters",
       "count": 1,
-      "impact": 9.39
+      "impact": 9.43
     },
     {
       "name": "EBioMedicine",
       "count": 1,
-      "impact": 12.18
+      "impact": 12.27
+    },
+    {
+      "name": "medRxiv",
+      "count": 1,
+      "impact": 1.0
     },
     {
       "name": "American Journal of Physiology-Cell Physiology",
       "count": 1,
-      "impact": 5.81
+      "impact": 5.86
     },
     {
       "name": "Malaria Journal",
       "count": 1,
-      "impact": 5.33
+      "impact": 5.34
     },
     {
       "name": "The Journal of General Physiology",
       "count": 1,
-      "impact": 2.89
+      "impact": 2.91
     },
     {
       "name": "Roczniki Polskiego Towarzystwa Matematycznego. Seria 3, Matematyka Stosowana/Matematyka Stosowana/Mathematica Applicanda",
       "count": 1,
-      "impact": 0.69
+      "impact": 0.74
     },
     {
       "name": "Lecture notes in networks and systems",
       "count": 1,
-      "impact": 1.08
+      "impact": 1.09
     },
     {
       "name": "Archives of Biochemistry and Biophysics",
       "count": 1,
-      "impact": 3.75
+      "impact": 3.78
     },
     {
       "name": "European Neuropsychopharmacology",
@@ -606,52 +613,52 @@
     {
       "name": "Methods in molecular biology",
       "count": 1,
-      "impact": 1.31
+      "impact": 1.32
     },
     {
       "name": "IEEE Transactions on Vehicular Technology",
       "count": 1,
-      "impact": 9.09
+      "impact": 9.12
     },
     {
       "name": "Neuro-Oncology",
       "count": 1,
-      "impact": 1.09
+      "impact": 1.1
+    },
+    {
+      "name": "mSystems",
+      "count": 1,
+      "impact": 6.44
     },
     {
       "name": "Data & Policy",
       "count": 1,
-      "impact": 5.65
-    },
-    {
-      "name": "SSRN Electronic Journal",
-      "count": 1,
-      "impact": 0.42
+      "impact": 5.67
     },
     {
       "name": "New Phytologist",
       "count": 1,
-      "impact": 8.52
+      "impact": 8.8
     },
     {
       "name": "Archiv für Pathologische Anatomie und Physiologie und für Klinische Medicin",
       "count": 1,
-      "impact": 3.4
+      "impact": 3.41
     },
     {
       "name": "ACS Omega",
       "count": 1,
-      "impact": 6.08
+      "impact": 6.11
     },
     {
       "name": "arXiv",
       "count": 1,
-      "impact": 5.87
+      "impact": 5.79
     },
     {
       "name": "Patterns",
       "count": 1,
-      "impact": 17.17
+      "impact": 17.26
     }
   ],
   "top_topics": [
@@ -676,16 +683,16 @@
       "count": 10
     },
     {
+      "topic": "Bioinformatics and Genomic Networks",
+      "count": 10
+    },
+    {
       "topic": "Computational Drug Discovery Methods",
       "count": 10
     },
     {
-      "topic": "Bioinformatics and Genomic Networks",
-      "count": 9
-    },
-    {
       "topic": "Single-cell and spatial transcriptomics",
-      "count": 8
+      "count": 9
     },
     {
       "topic": "Advanced Proteomics Techniques and Applications",
@@ -698,6 +705,10 @@
     {
       "topic": "Gut microbiota and health",
       "count": 7
+    },
+    {
+      "topic": "Gene expression and cancer classification",
+      "count": 6
     },
     {
       "topic": "Scientific Computing and Data Management",
@@ -725,10 +736,6 @@
     },
     {
       "topic": "Diabetes, Cardiovascular Risks, and Lipoproteins",
-      "count": 4
-    },
-    {
-      "topic": "Genetic Associations and Epidemiology",
       "count": 4
     },
     {
@@ -825,6 +832,11 @@
     {
       "a": "Dementia and Cognitive Impairment Research",
       "b": "Functional Brain Connectivity Studies",
+      "weight": 3
+    },
+    {
+      "a": "Bioinformatics and Genomic Networks",
+      "b": "Gene expression and cancer classification",
       "weight": 3
     },
     {
@@ -930,11 +942,6 @@
     {
       "a": "Advanced Proteomics Techniques and Applications",
       "b": "Bioinformatics and Genomic Networks",
-      "weight": 2
-    },
-    {
-      "a": "Neurogenesis and neuroplasticity mechanisms",
-      "b": "Single-cell and spatial transcriptomics",
       "weight": 2
     }
   ],
