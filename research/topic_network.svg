@@ -9,7 +9,6 @@
   <line x1="297.6" y1="152.6" x2="222.6" y2="227.6" stroke="#999" stroke-width="1.30" stroke-opacity="0.55"/>
   <line x1="222.6" y1="227.6" x2="577.4" y2="432.4" stroke="#999" stroke-width="1.30" stroke-opacity="0.55"/>
   <line x1="297.6" y1="152.6" x2="577.4" y2="432.4" stroke="#999" stroke-width="1.30" stroke-opacity="0.55"/>
-  <line x1="222.6" y1="432.4" x2="502.4" y2="507.4" stroke="#999" stroke-width="1.30" stroke-opacity="0.55"/>
   <circle cx="400.0" cy="125.2" r="26.0" fill="#e45756" stroke="#fff" stroke-width="2"/>
   <text x="400.0" y="165.2" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333">Cell Image Analysis Techn…</text>
   <circle cx="502.4" cy="152.6" r="25.3" fill="#e45756" stroke="#fff" stroke-width="2"/>

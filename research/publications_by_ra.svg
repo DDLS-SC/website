@@ -4,9 +4,9 @@
   <text x="360.0" y="32" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#222">Publications by research area</text>
   <text x="360.0" y="54" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#666">DOI counts from student ORCID profiles</text>
   <line x1="70" y1="70.0" x2="690" y2="70.0" stroke="#ddd" stroke-width="1"/>
-  <text x="62" y="74.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666">63</text>
+  <text x="62" y="74.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666">65</text>
   <line x1="70" y1="140.0" x2="690" y2="140.0" stroke="#ddd" stroke-width="1"/>
-  <text x="62" y="144.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666">47</text>
+  <text x="62" y="144.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666">49</text>
   <line x1="70" y1="210.0" x2="690" y2="210.0" stroke="#ddd" stroke-width="1"/>
   <text x="62" y="214.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666">32</text>
   <line x1="70" y1="280.0" x2="690" y2="280.0" stroke="#ddd" stroke-width="1"/>
@@ -14,15 +14,15 @@
   <line x1="70" y1="350.0" x2="690" y2="350.0" stroke="#ddd" stroke-width="1"/>
   <text x="62" y="354.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666">0</text>
   <rect x="82.0" y="70.0" width="140.0" height="280.0" fill="#1f77b4" rx="4"/>
-  <text x="152.0" y="64.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">63</text>
+  <text x="152.0" y="64.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">65</text>
   <text x="152.0" y="372" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333">PMD</text>
-  <rect x="234.0" y="154.4" width="140.0" height="195.6" fill="#2ca02c" rx="4"/>
-  <text x="304.0" y="148.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">44</text>
+  <rect x="234.0" y="160.5" width="140.0" height="189.5" fill="#2ca02c" rx="4"/>
+  <text x="304.0" y="154.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">44</text>
   <text x="304.0" y="372" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333">CMB</text>
-  <rect x="386.0" y="216.7" width="140.0" height="133.3" fill="#ff7f0e" rx="4"/>
-  <text x="456.0" y="210.7" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">30</text>
+  <rect x="386.0" y="220.8" width="140.0" height="129.2" fill="#ff7f0e" rx="4"/>
+  <text x="456.0" y="214.8" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">30</text>
   <text x="456.0" y="372" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333">EBI</text>
-  <rect x="538.0" y="278.9" width="140.0" height="71.1" fill="#9467bd" rx="4"/>
-  <text x="608.0" y="272.9" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">16</text>
+  <rect x="538.0" y="281.1" width="140.0" height="68.9" fill="#9467bd" rx="4"/>
+  <text x="608.0" y="275.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222">16</text>
   <text x="608.0" y="372" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333">EB</text>
 </svg>
